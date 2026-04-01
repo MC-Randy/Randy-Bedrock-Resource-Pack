@@ -1,0 +1,38 @@
+{
+  "stone": {
+    "blockshape": "block"
+  },
+  "dirt": {
+    "blockshape": "block"
+  },
+  "deepslate": {
+    "blockshape": "block"
+  },
+  "netherrack": {
+    "blockshape": "block"
+  },
+  "hopper": {
+    "textures": {
+      "west": "hopper_outside_west",
+      "east": "hopper_outside_east",
+      "up": "hopper_top",
+      "south": "hopper_outside_south",
+      "down": "hopper_inside",
+      "north": "hopper_outside_north"
+    },
+    "sound": "metal"
+  },
+  "sticky_piston": {
+    "textures": {
+      "down": "piston_bottom",
+      "side": "piston_side_sticky",
+      "up": "piston_top"
+    },
+    "sound": "stone",
+    "carried_textures": {
+      "down": "piston_bottom",
+      "side": "piston_side_sticky",
+      "up": "piston_top_sticky"
+    }
+  }
+}
