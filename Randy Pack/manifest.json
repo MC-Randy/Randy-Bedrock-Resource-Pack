@@ -1,18 +1,18 @@
 {
   "format_version": 2,
   "header": {
-    "description": "1.5.2",
+    "description": "1.7.0",
     "name": "Randy Pack",
     "uuid": "79821c82-1b9a-11ef-9262-0242ac120002",
-    "version": [1, 5, 2],
+    "version": [1, 7, 0],
     "min_engine_version": [1, 17, 30]
   },
   "modules": [
     {
-      "description": "1.5.2",
+      "description": "1.7.0",
       "type": "resources",
       "uuid": "801ab914-1b9a-11ef-9262-0242ac120002",
-      "version": [1, 5, 2]
+      "version": [1, 7, 0]
     }
   ]
 }
