@@ -1,0 +1,32 @@
+name: Release mcpack
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Check required files
+        run: |
+          for f in manifest.json credits.txt LICENSE LICENSE-BedrockTweaks; do
+            test -f "$f" || { echo "Missing $f"; exit 1; }
+          done
+
+      - name: Build mcpack
+        run: zip -r Randy-Bedrock-Resource-Pack.mcpack . -x ".git/*" ".github/*" ".gitignore" "README.md"
+
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" Randy-Bedrock-Resource-Pack.mcpack \
+            --title "Randy Bedrock Resource Pack $GITHUB_REF_NAME" \
+            --generate-notes
