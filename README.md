@@ -1,3 +1,5 @@
+Since Randy moved to Java in the summer of 2026, this repository is no longer maintained. There is a [Java version of the pack](https://github.com/MC-Randy/Randy-Resource-Pack) now.
+
 # Randy Pack
 
 This is the texture pack used for the Minecraft Bedrock Realm, Randy. While the GitHub contains the most up to date version, that version may or may not be uploaded to the Realm currently.
