@@ -21,3 +21,16 @@ This is the texture pack used for the Minecraft Bedrock Realm, Randy. While the 
 - There is a Randy title when loading into Realms.
 - The Panorama has been replaced with one of The Walls.
 - All of a villagers trades are visible initially.
+
+## Credits
+
+Some files in this pack are from, or based on, Bedrock Tweaks:
+
+Vanilla Tweaks: https://vanillatweaks.net/
+Bedrock Tweaks: https://bedrocktweaks.net/
+
+## License
+
+My original work is all rights reserved. Bedrock Tweaks files are
+covered by their own license. See [LICENSE](LICENSE) and
+[LICENSE-BedrockTweaks](LICENSE-BedrockTweaks) for details.
